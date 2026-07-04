@@ -1,5 +1,6 @@
 body{
     background-color: black;
+    padding-left: 50px;
 }
 
 h1 {
@@ -24,6 +25,12 @@ h3 {
     font-size: 20px;
     
 }
+
+.about-me {
+    color: white;
+    font-size: 20px;
+}
+
 
 
 
